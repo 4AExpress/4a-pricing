@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T19:40:37.915435",
+  "fetched_at": "2026-12-14T21:55:03.004902",
   "source": "https://mydhl.express.dhl/gr/el/ship/surcharges.html#/fuel_surcharge",
   "parse_warnings": [],
   "air": [
@@ -9,22 +9,22 @@
       "week_start": "2026-12-21",
       "week_end": "2026-12-27",
       "is_current": false,
-      "is_next": false
+      "is_next": true
     },
     {
       "week": "Δεκέμβριος 14-20, 2026",
       "pct": 44.0,
       "week_start": "2026-12-14",
       "week_end": "2026-12-20",
-      "is_current": false,
-      "is_next": true
+      "is_current": true,
+      "is_next": false
     },
     {
       "week": "Δεκέμβριος 7-13, 2026",
       "pct": 45.75,
       "week_start": "2026-12-07",
       "week_end": "2026-12-13",
-      "is_current": true,
+      "is_current": false,
       "is_next": false
     }
   ],
@@ -35,28 +35,28 @@
       "week_start": "2026-12-21",
       "week_end": "2026-12-27",
       "is_current": false,
-      "is_next": false
+      "is_next": true
     },
     {
       "week": "Δεκέμβριος 14-20, 2026",
       "pct": 33.25,
       "week_start": "2026-12-14",
       "week_end": "2026-12-20",
-      "is_current": false,
-      "is_next": true
+      "is_current": true,
+      "is_next": false
     },
     {
       "week": "Δεκέμβριος 7-13, 2026",
       "pct": 35.25,
       "week_start": "2026-12-07",
       "week_end": "2026-12-13",
-      "is_current": true,
+      "is_current": false,
       "is_next": false
     }
   ],
-  "current_air": 45.75,
-  "current_road": 35.25,
-  "changed": false,
+  "current_air": 44.0,
+  "current_road": 33.25,
+  "changed": true,
   "previous_air": 45.75,
   "previous_road": 35.25
 }
