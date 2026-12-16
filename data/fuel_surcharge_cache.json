@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T21:55:03.004902",
+  "fetched_at": "2026-12-16T00:52:54.437855",
   "source": "https://mydhl.express.dhl/gr/el/ship/surcharges.html#/fuel_surcharge",
   "parse_warnings": [],
   "air": [
@@ -56,7 +56,7 @@
   ],
   "current_air": 44.0,
   "current_road": 33.25,
-  "changed": true,
-  "previous_air": 45.75,
-  "previous_road": 35.25
+  "changed": false,
+  "previous_air": 44.0,
+  "previous_road": 33.25
 }
