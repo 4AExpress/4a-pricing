@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T12:31:45.151029",
+  "fetched_at": "2026-12-22T12:22:03.019052",
   "source": "https://mydhl.express.dhl/gr/el/ship/surcharges.html#/fuel_surcharge",
   "parse_warnings": [
     "air[0] «Δεκέμβριος 28, 2026-Ιανουάριος 3, 2027»: μη αναγνωρίσιμη μορφή",
@@ -59,7 +59,7 @@
   ],
   "current_air": 41.75,
   "current_road": 31.5,
-  "changed": true,
-  "previous_air": 44.0,
-  "previous_road": 33.25
+  "changed": false,
+  "previous_air": 41.75,
+  "previous_road": 31.5
 }
