@@ -1,11 +1,13 @@
 {
-  "fetched_at": "2026-12-27T11:32:39.548445",
+  "fetched_at": "2026-12-28T13:50:49.234104",
   "source": "https://mydhl.express.dhl/gr/el/ship/surcharges.html#/fuel_surcharge",
   "parse_warnings": [
     "air[1] «Δεκέμβριος 28, 2026-Ιανουάριος 3, 2027»: μη αναγνωρίσιμη μορφή",
     "road[1] «Δεκέμβριος 28, 2026-Ιανουάριος 3, 2027»: μη αναγνωρίσιμη μορφή",
     "air: [0] και [2] δεν είναι διαδοχικές εβδομάδες (διαφορά 14 ημερών: «Ιανουάριος 4-10, 2027» → «Δεκέμβριος 21-27, 2026»)",
-    "road: [0] και [2] δεν είναι διαδοχικές εβδομάδες (διαφορά 14 ημερών: «Ιανουάριος 4-10, 2027» → «Δεκέμβριος 21-27, 2026»)"
+    "road: [0] και [2] δεν είναι διαδοχικές εβδομάδες (διαφορά 14 ημερών: «Ιανουάριος 4-10, 2027» → «Δεκέμβριος 21-27, 2026»)",
+    "air: καμία εβδομάδα δεν περιέχει την 2026-12-28 — εφαρμόστηκε η θέση (i==1)",
+    "road: καμία εβδομάδα δεν περιέχει την 2026-12-28 — εφαρμόστηκε η θέση (i==1)"
   ],
   "air": [
     {
@@ -14,14 +16,14 @@
       "week_start": "2027-01-04",
       "week_end": "2027-01-10",
       "is_current": false,
-      "is_next": false
+      "is_next": true
     },
     {
       "week": "Δεκέμβριος 28, 2026-Ιανουάριος 3, 2027",
       "pct": 39.25,
       "week_start": null,
       "week_end": null,
-      "is_current": false,
+      "is_current": true,
       "is_next": false
     },
     {
@@ -29,7 +31,7 @@
       "pct": 41.75,
       "week_start": "2026-12-21",
       "week_end": "2026-12-27",
-      "is_current": true,
+      "is_current": false,
       "is_next": false
     }
   ],
@@ -40,14 +42,14 @@
       "week_start": "2027-01-04",
       "week_end": "2027-01-10",
       "is_current": false,
-      "is_next": false
+      "is_next": true
     },
     {
       "week": "Δεκέμβριος 28, 2026-Ιανουάριος 3, 2027",
       "pct": 29.25,
       "week_start": null,
       "week_end": null,
-      "is_current": false,
+      "is_current": true,
       "is_next": false
     },
     {
@@ -55,13 +57,13 @@
       "pct": 31.5,
       "week_start": "2026-12-21",
       "week_end": "2026-12-27",
-      "is_current": true,
+      "is_current": false,
       "is_next": false
     }
   ],
-  "current_air": 41.75,
-  "current_road": 31.5,
-  "changed": false,
+  "current_air": 39.25,
+  "current_road": 29.25,
+  "changed": true,
   "previous_air": 41.75,
   "previous_road": 31.5
 }
